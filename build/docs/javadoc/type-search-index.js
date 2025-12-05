@@ -1,0 +1,1 @@
+typeSearchIndex = [{"l":"All Classes and Interfaces","u":"allclasses-index.html"},{"p":"tictactoe","l":"Board"},{"p":"tictactoe","l":"Main"},{"p":"tictactoe","l":"PlayerStats"},{"p":"tictactoe","l":"StatsRepository"},{"p":"tictactoe","l":"TicTacToeFrame"},{"p":"tictactoe","l":"TicTacToeGame"}];updateSearchResults();

@@ -1,0 +1,12 @@
+-classpath '/Users/corina/Project_Object_Oriented/build/classes/java/main:/Users/corina/Project_Object_Oriented/build/resources/main'
+-quiet 
+-d '/Users/corina/Project_Object_Oriented/build/docs/javadoc'
+-windowtitle 'Project_Object_Oriented API'
+-doctitle 'Project_Object_Oriented API'
+-notimestamp 
+'/Users/corina/Project_Object_Oriented/src/main/java/tictactoe/TicTacToeFrame.java'
+'/Users/corina/Project_Object_Oriented/src/main/java/tictactoe/PlayerStats.java'
+'/Users/corina/Project_Object_Oriented/src/main/java/tictactoe/TicTacToeGame.java'
+'/Users/corina/Project_Object_Oriented/src/main/java/tictactoe/Main.java'
+'/Users/corina/Project_Object_Oriented/src/main/java/tictactoe/Board.java'
+'/Users/corina/Project_Object_Oriented/src/main/java/tictactoe/StatsRepository.java'
